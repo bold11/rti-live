@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "universe_size": 317,
-  "overview": "Screen shows strong momentum in biotech/healthcare (MRNA, REGN) and select refiners (MPC, VLO) with solid long-term trend quality. Several short-term names face event risk: ZS guidance withdrawal is a major red flag, WMT has mixed analyst signals, DIS had a box-office miss offset by streaming strength. Energy refiners show weak near-term momentum despite strong long-term trend/sharpe. Favor names with confirming news over pure quant score.",
+  "overview": "Screen shows strength concentrated in healthcare/biotech (MRNA), industrials (DD) and cybersecurity/software (OKTA, ZS) with solid trend and sharpe metrics. Energy refiners (MPC, VLO) show fading short-term momentum despite long-term quality, with analyst downgrades. ZS's acquisition-driven guidance withdrawal and RBLX's controversy/weak sharpe are red flags despite quant scores. Overall market favors selective quality momentum names with clean news.",
   "short": [
     {
       "rank": 1,
       "symbol": "MRNA",
       "conviction": "high",
-      "thesis": "Strong multi-horizon momentum (12-1 mom 8.66, sharpe 1.75) with supportive pipeline news on cancer vaccine program.",
-      "entry": "Consider scaling in on any pullback toward rising 200sma support; size moderately given biotech volatility.",
-      "risks": "Binary clinical/regulatory readouts could reverse momentum quickly."
+      "thesis": "Exceptional momentum and sharpe with positive clinical/commercial news flow supporting near-term continuation.",
+      "entry": "Consider scaling in on dips toward 240-245 support; size moderately given biotech volatility.",
+      "risks": "Binary vaccine/clinical news or broader biotech rotation could reverse sharp momentum quickly."
     },
     {
       "rank": 2,
-      "symbol": "REGN",
+      "symbol": "OKTA",
       "conviction": "medium",
-      "thesis": "Solid momentum and vol-adj mom with fresh UK regulatory approval for Linvoseltamab as a catalyst.",
-      "entry": "Enter on confirmation above recent consolidation; avoid chasing extended RSI near 62.",
-      "risks": "High absolute share price means larger position sizing swings; patent/pricing risk for pipeline drugs."
+      "thesis": "Strong momentum and balanced short/long scores backed by solid Q3 earnings beat.",
+      "entry": "Enter near current levels or on pullback to 200-205; keep position modest pending security breach follow-up.",
+      "risks": "ShinyHunters-linked security incident could escalate into reputational/customer churn risk."
     },
     {
       "rank": 3,
       "symbol": "DIS",
-      "conviction": "low",
-      "thesis": "Momentum intact and streaming viewership records offset a weak theatrical box-office result.",
-      "entry": "Small starter position only; wait for pullback given RSI 72.4 is overbought.",
-      "risks": "Box office miss could pressure near-term content/ad revenue narrative."
+      "conviction": "medium",
+      "thesis": "Good short-term momentum with high RSI showing strength and no negative catalysts in recent news.",
+      "entry": "Preferable to wait for pullback given RSI 73 overbought condition; modest position size.",
+      "risks": "Overbought RSI increases risk of near-term mean reversion/pullback."
     }
   ],
   "long": [
@@ -34,172 +34,172 @@
       "rank": 1,
       "symbol": "MRNA",
       "conviction": "high",
-      "thesis": "Best long score in set (2.045) driven by 12-1 and 6m momentum plus strong sharpe, with pipeline diversification into oncology.",
-      "entry": "Build core position over time; invalidated by failed cancer vaccine data or renewed vaccine demand decline.",
-      "risks": "Regulatory/ clinical binary risk and reliance on vaccine revenue."
+      "thesis": "Top long-term score driven by massive 12-month momentum, high consistency and strong sharpe ratio.",
+      "entry": "Core long-term position, add on weakness; monitor price target cuts from sell-side.",
+      "risks": "Vaccine demand cyclicality and pipeline setbacks could derail the long-term trend."
     },
     {
       "rank": 2,
       "symbol": "DD",
-      "conviction": "medium",
-      "thesis": "Consistent trend (consistency 0.71, sharpe 1.22) with no adverse news, conference participation is neutral-to-positive.",
-      "entry": "Add on dips near 200sma support; routine industrial exposure fits long-term trend allocation.",
-      "risks": "Cyclical exposure to industrial/materials demand slowdown."
+      "conviction": "high",
+      "thesis": "Strong long-term trend quality with high consistency, sharpe and multi-month momentum, no negative news.",
+      "entry": "Buy on any pullback toward 150; standard position sizing given clean technical trend.",
+      "risks": "Industrial cyclical exposure to macro slowdown could stall momentum."
     },
     {
       "rank": 3,
-      "symbol": "OKTA",
-      "conviction": "low",
-      "thesis": "Strong 12-1 momentum (1.71) and sharpe 1.42, but security breach headline warrants caution before full conviction.",
-      "entry": "Wait for clarity on breach impact before adding; start with small tranche.",
-      "risks": "Hacking/security incident could damage customer trust and bookings."
+      "symbol": "TGT",
+      "conviction": "medium",
+      "thesis": "Improving long-term score with best-in-class sharpe and positive holiday season news flow.",
+      "entry": "Accumulate gradually near current levels given moderate momentum; small-to-moderate size.",
+      "risks": "Consumer discretionary spending softness could hurt holiday quarter results."
     }
   ],
   "avoid": [
     {
       "symbol": "ZS",
-      "reason": "Withdrew financial guidance and canceled earnings call following acquisition announcement, plus two analyst downgrades-quant momentum is now unreliable."
+      "reason": "Withdrew financial guidance and canceled earnings call amid acquisition, plus analyst downgrade-too much uncertainty despite strong quant score."
     },
     {
-      "symbol": "WMT",
-      "reason": "Removed from Morgan Stanley's preferred list despite price target raise; mixed signals warrant watching before entry."
+      "symbol": "RBLX",
+      "reason": "Negative long-term score, weak sharpe, and youth-safety investigation headline risk outweigh short-term momentum."
     },
     {
       "symbol": "MPC",
-      "reason": "Negative short-term momentum and weak RSI despite long-term score; no strong catalyst news to support entry now."
+      "reason": "Negative short-term score and Goldman downgrade signal fading momentum despite long-term quality metrics."
     },
     {
       "symbol": "VLO",
-      "reason": "Negative short-term momentum and RSI near oversold with no fundamental catalyst beyond a leveraged ETF launch."
+      "reason": "Negative short-term momentum and weak RSI band despite decent long-term trend; wait for stabilization."
     },
     {
       "symbol": "U",
-      "reason": "Weak long-term score and negative 12-1 momentum despite short-term strength; lacks confirming news catalyst."
+      "reason": "Weak long-term score and negative 12-month momentum suggest short-term pop may not be durable."
     }
   ],
   "screen": {
     "short": [
       {
-        "symbol": "MRNA",
-        "score": 1.47,
-        "r3m": 0.7371,
-        "rsi": 59
-      },
-      {
-        "symbol": "U",
-        "score": 1.4,
-        "r3m": 0.22,
-        "rsi": 61
-      },
-      {
         "symbol": "ZS",
-        "score": 1.4,
-        "r3m": 0.382,
-        "rsi": 70
-      },
-      {
-        "symbol": "WMT",
-        "score": 1.35,
-        "r3m": 0.2396,
-        "rsi": 61
-      },
-      {
-        "symbol": "REGN",
-        "score": 1.32,
-        "r3m": 0.2137,
-        "rsi": 62
-      },
-      {
-        "symbol": "DIS",
-        "score": 1.29,
-        "r3m": 0.1957,
-        "rsi": 72
-      },
-      {
-        "symbol": "IDXX",
-        "score": 1.27,
-        "r3m": 0.2737,
-        "rsi": 64
-      },
-      {
-        "symbol": "PG",
-        "score": 1.26,
-        "r3m": 0.1918,
+        "score": 1.55,
+        "r3m": 0.4794,
         "rsi": 66
       },
       {
-        "symbol": "RSG",
-        "score": 1.26,
-        "r3m": 0.1394,
-        "rsi": 61
+        "symbol": "MRNA",
+        "score": 1.5,
+        "r3m": 0.6677,
+        "rsi": 60
+      },
+      {
+        "symbol": "U",
+        "score": 1.48,
+        "r3m": 0.2867,
+        "rsi": 62
+      },
+      {
+        "symbol": "RBLX",
+        "score": 1.41,
+        "r3m": 0.3911,
+        "rsi": 63
+      },
+      {
+        "symbol": "DIS",
+        "score": 1.32,
+        "r3m": 0.207,
+        "rsi": 73
+      },
+      {
+        "symbol": "OKTA",
+        "score": 1.3,
+        "r3m": 0.2957,
+        "rsi": 56
       },
       {
         "symbol": "MAR",
+        "score": 1.27,
+        "r3m": 0.2743,
+        "rsi": 61
+      },
+      {
+        "symbol": "IDXX",
         "score": 1.25,
-        "r3m": 0.2308,
-        "rsi": 60
+        "r3m": 0.3409,
+        "rsi": 67
+      },
+      {
+        "symbol": "APP",
+        "score": 1.16,
+        "r3m": 0.3287,
+        "rsi": 66
+      },
+      {
+        "symbol": "TTWO",
+        "score": 1.15,
+        "r3m": 0.114,
+        "rsi": 66
       }
     ],
     "long": [
       {
         "symbol": "MRNA",
-        "score": 2.04,
-        "r3m": 0.7371,
-        "rsi": 59
+        "score": 2.05,
+        "r3m": 0.6677,
+        "rsi": 60
       },
       {
         "symbol": "DD",
         "score": 1.96,
-        "r3m": 0.1487,
-        "rsi": 61
+        "r3m": 0.183,
+        "rsi": 64
       },
       {
         "symbol": "MPC",
-        "score": 1.31,
-        "r3m": -0.0047,
-        "rsi": 42
+        "score": 1.26,
+        "r3m": -0.0211,
+        "rsi": 45
       },
       {
         "symbol": "VLO",
-        "score": 1.27,
-        "r3m": -0.0541,
-        "rsi": 40
-      },
-      {
-        "symbol": "OKTA",
-        "score": 1.24,
-        "r3m": 0.2489,
-        "rsi": 60
+        "score": 1.23,
+        "r3m": -0.0359,
+        "rsi": 47
       },
       {
         "symbol": "TGT",
-        "score": 1.22,
-        "r3m": 0.0628,
-        "rsi": 61
+        "score": 1.2,
+        "r3m": 0.0557,
+        "rsi": 62
       },
       {
-        "symbol": "PSX",
-        "score": 1.16,
-        "r3m": -0.0036,
-        "rsi": 43
-      },
-      {
-        "symbol": "PANW",
-        "score": 0.96,
-        "r3m": 0.057,
-        "rsi": 65
-      },
-      {
-        "symbol": "ELF",
-        "score": 0.86,
-        "r3m": 0.0614,
+        "symbol": "OKTA",
+        "score": 1.18,
+        "r3m": 0.2957,
         "rsi": 56
       },
       {
+        "symbol": "PSX",
+        "score": 1.11,
+        "r3m": -0.0146,
+        "rsi": 48
+      },
+      {
+        "symbol": "PANW",
+        "score": 0.92,
+        "r3m": 0.2108,
+        "rsi": 63
+      },
+      {
+        "symbol": "ELF",
+        "score": 0.87,
+        "r3m": 0.1389,
+        "rsi": 63
+      },
+      {
         "symbol": "TRGP",
-        "score": 0.85,
-        "r3m": -0.0147,
-        "rsi": 52
+        "score": 0.86,
+        "r3m": 0.0562,
+        "rsi": 63
       }
     ]
   },
