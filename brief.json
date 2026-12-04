@@ -1,76 +1,80 @@
 {
   "schema": 1,
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "universe_size": 317,
-  "overview": "Screen favors cybersecurity/biotech momentum and refining/industrial quality trends. Several top quant names carry red flags: ZS pulled guidance amid an acquisition, PANW faces a high-profile short call despite strong earnings, and MPC/TGT were downgraded. Favor names where news corroborates or is neutral to the quant signal, and avoid binary/event-driven names near-term.",
+  "overview": "Screen favors momentum/quality names in software security, healthcare, and energy refiners. Several top quant scores are clouded by binary news: ZS guidance withdrawal amid M&A, MRNA insider selling plus downgrade, PANW facing a high-profile short call, and refiners (VLO, MPC) seeing analyst downgrades despite decent long-term scores. Best risk-adjusted setups are OKTA (clean earnings beat, no red flags) and MRNA/DD for long-term trend despite near-term noise. TGT and refiners show deteriorating analyst sentiment despite reasonable scores, warranting caution.",
   "short": [
     {
       "rank": 1,
       "symbol": "OKTA",
       "conviction": "high",
-      "thesis": "Strong short-term score with clean earnings beat and raised Q4 guidance, no contradicting news.",
-      "entry": "Consider scaling in on any pullback toward prior breakout level; size normally.",
-      "risks": "High RSI (63.8) suggests near-term overbought risk into next catalyst."
+      "thesis": "Strong short-term score with clean Q3 beat and guidance, no contradicting news, solid vol-adjusted momentum.",
+      "entry": "Consider entry on pullback toward 220-225 support; size normally given clean catalyst.",
+      "risks": "High RSI (63.8) and rich valuation could trigger profit-taking into next catalyst."
     },
     {
       "rank": 2,
-      "symbol": "NET",
+      "symbol": "BIIB",
       "conviction": "medium",
-      "thesis": "Solid momentum and vol-surge with constructive post-quantum crypto industry tailwind news.",
-      "entry": "Wait for pullback given RSI 67.4; trim size given ongoing recapitalization legal proceedings.",
-      "risks": "Legal proceedings update could introduce volatility or negative surprise."
+      "thesis": "Positive price target raise and partnership news support momentum, though overbought RSI 77 flags near-term risk.",
+      "entry": "Wait for pullback below 300 given elevated RSI before adding full size.",
+      "risks": "Litifilimab phase 3 data could disappoint and reverse recent price target optimism."
     },
     {
       "rank": 3,
-      "symbol": "BIIB",
-      "conviction": "medium",
-      "thesis": "Momentum plus price target raise and positive pipeline collaboration news support near-term strength.",
-      "entry": "Monitor Litifilimab Phase 3 readout details before adding; use modest position size given biotech binary risk.",
-      "risks": "Phase 3 results could disappoint despite 'topline' framing, triggering sharp reversal."
+      "symbol": "NET",
+      "conviction": "low",
+      "thesis": "Decent short-term momentum and vol surge, with sector-wide post-quantum crypto migration narrative as tailwind.",
+      "entry": "Small starter position only; confirm follow-through above recent highs before adding.",
+      "risks": "Valuation is stretched and long-term score is weak, suggesting momentum could be short-lived."
     }
   ],
   "long": [
     {
       "rank": 1,
-      "symbol": "MRNA",
+      "symbol": "DD",
       "conviction": "high",
-      "thesis": "Exceptional long-term score with strong 12-month momentum and consistency, outweighing a single sell-side downgrade.",
-      "entry": "Accumulate on dips; downgrade is a single analyst view versus strong trend and new product catalysts.",
-      "risks": "Vaccine demand cyclicality and binary regulatory/clinical news could reverse trend quickly."
+      "thesis": "Strong long-term score with high consistency, sharpe, and 12-1 momentum, no contradicting news found.",
+      "entry": "Build position on any dip toward rising 200-day SMA support.",
+      "risks": "Lack of recent news coverage means limited visibility into near-term catalysts."
     },
     {
       "rank": 2,
-      "symbol": "DD",
+      "symbol": "MRNA",
       "conviction": "medium",
-      "thesis": "Top long-term score driven by strong 6/12-month momentum, high consistency, and solid Sharpe with no adverse news.",
-      "entry": "Build position gradually; no major catalysts flagged, so standard sizing appropriate.",
-      "risks": "Lack of recent news coverage limits visibility into near-term risks."
+      "thesis": "Exceptional 12-month momentum and sharpe support long-term quality trend despite near-term noise.",
+      "entry": "Scale in gradually; avoid chasing post-downgrade weakness, watch for stabilization.",
+      "risks": "Insider selling notice and sell-side downgrade could pressure shares near-term and should be monitored closely."
     },
     {
       "rank": 3,
-      "symbol": "TGT",
-      "conviction": "low",
-      "thesis": "Decent long-term consistency and Sharpe, but fresh sell-side downgrade creates near-term overhang.",
-      "entry": "Small starter position only; wait for stabilization before adding given downgrade.",
-      "risks": "Roth Capital's Sell rating signals potential fundamental concerns that could worsen trend."
+      "symbol": "OKTA",
+      "conviction": "medium",
+      "thesis": "Long-term score supported by strong sharpe and momentum alongside confirmed earnings strength.",
+      "entry": "Treat as core holding addition on weakness; combine with short-term entry if pullback occurs.",
+      "risks": "Elevated vol_surge suggests crowded trade that could unwind quickly on broader tech selloff."
     }
   ],
   "avoid": [
     {
       "symbol": "ZS",
-      "reason": "Withdrew financial guidance and canceled earnings call amid acquisition announcement, plus analyst downgrade-too much uncertainty despite strong quant score."
+      "reason": "Withdrew financial guidance and canceled earnings call amid acquisition announcement, high uncertainty despite strong quant score."
     },
     {
       "symbol": "PANW",
-      "reason": "High-profile short position announced by Michael Burry despite strong earnings; wait for clarity."
-    },
-    {
-      "symbol": "MPC",
-      "reason": "Goldman Sachs downgrade to Neutral and negative short-term momentum metrics despite decent long-term score."
+      "reason": "High-profile short position announced by Michael Burry creates headline risk despite strong fundamentals."
     },
     {
       "symbol": "VLO",
-      "reason": "Negative short-term momentum and no strong catalyst; leveraged ETF launch is noise not fundamental signal."
+      "reason": "Negative short-term momentum and mixed analyst sentiment despite reasonable long-term score."
+    },
+    {
+      "symbol": "MPC",
+      "reason": "Downgraded to Neutral from Buy by Goldman Sachs with negative short-term momentum metrics."
+    },
+    {
+      "symbol": "TGT",
+      "reason": "Downgraded to Sell by Roth Capital despite decent long-term score, sentiment conflict warrants caution."
     }
   ],
   "screen": {
