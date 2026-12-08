@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T03:42:57+00:00",
-  "as_of": "2026-12-04",
+  "generated_at": "2026-12-08T07:47:33+00:00",
+  "as_of": "2026-12-07",
   "market": "SPY",
   "regime": {
-    "label": "WEAK_BULL",
+    "label": "EUPHORIA",
     "probability": 1.0,
     "confirmed": true,
-    "days": 4,
+    "days": 6,
     "vol": "high",
     "stance": "HighVolDefensive",
     "uncertain": false,
@@ -15,303 +15,303 @@
   },
   "history": [
     {
-      "d": "2026-09-11",
-      "regime": "WEAK_BULL",
-      "vol": "high"
-    },
-    {
       "d": "2026-09-14",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-15",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-16",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-17",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-18",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-21",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-22",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-23",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-24",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-25",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-28",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-29",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-09-30",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-10-01",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-10-02",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-10-05",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-10-06",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-07",
-      "regime": "STRONG_BULL",
-      "vol": "mid"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-08",
-      "regime": "STRONG_BULL",
-      "vol": "mid"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-09",
-      "regime": "STRONG_BULL",
-      "vol": "mid"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-12",
-      "regime": "STRONG_BULL",
-      "vol": "mid"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-13",
-      "regime": "STRONG_BULL",
-      "vol": "mid"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-14",
-      "regime": "STRONG_BULL",
-      "vol": "mid"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-15",
-      "regime": "STRONG_BULL",
-      "vol": "mid"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-16",
-      "regime": "STRONG_BULL",
-      "vol": "mid"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-19",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-20",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-21",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-22",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-23",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-26",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-27",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-28",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-29",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-10-30",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-11-02",
-      "regime": "WEAK_BULL",
-      "vol": "high"
+      "regime": "WEAK_BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-11-03",
-      "regime": "CRASH",
+      "regime": "STRONG_BEAR",
       "vol": "mid"
     },
     {
       "d": "2026-11-04",
-      "regime": "CRASH",
+      "regime": "STRONG_BEAR",
       "vol": "mid"
     },
     {
       "d": "2026-11-05",
-      "regime": "CRASH",
+      "regime": "STRONG_BEAR",
       "vol": "mid"
     },
     {
       "d": "2026-11-06",
-      "regime": "CRASH",
+      "regime": "STRONG_BEAR",
       "vol": "mid"
     },
     {
       "d": "2026-11-09",
       "regime": "CRASH",
-      "vol": "mid"
+      "vol": "high"
     },
     {
       "d": "2026-11-10",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-11",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-12",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-13",
-      "regime": "STRONG_BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-11-16",
-      "regime": "STRONG_BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-11-17",
-      "regime": "STRONG_BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-11-18",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-19",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-20",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-23",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-24",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-25",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-27",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-11-30",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-12-01",
-      "regime": "STRONG_BEAR",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-12-02",
-      "regime": "STRONG_BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-03",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-04",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
+      "vol": "high"
+    },
+    {
+      "d": "2026-12-07",
+      "regime": "EUPHORIA",
       "vol": "high"
     }
   ],
@@ -319,45 +319,45 @@
     "short": [
       {
         "symbol": "ZS",
-        "score": 1.878
-      },
-      {
-        "symbol": "NET",
-        "score": 1.683
+        "score": 1.875
       },
       {
         "symbol": "PANW",
-        "score": 1.623
-      },
-      {
-        "symbol": "OKTA",
-        "score": 1.563
+        "score": 1.568
       },
       {
         "symbol": "BIIB",
-        "score": 1.427
+        "score": 1.533
+      },
+      {
+        "symbol": "NET",
+        "score": 1.512
+      },
+      {
+        "symbol": "DOCU",
+        "score": 1.406
       }
     ],
     "long": [
       {
         "symbol": "MRNA",
-        "score": 2.04
+        "score": 2.044
       },
       {
         "symbol": "DD",
-        "score": 1.963
-      },
-      {
-        "symbol": "OKTA",
-        "score": 1.301
+        "score": 1.962
       },
       {
         "symbol": "TGT",
-        "score": 1.264
+        "score": 1.275
       },
       {
         "symbol": "VLO",
-        "score": 1.263
+        "score": 1.239
+      },
+      {
+        "symbol": "MPC",
+        "score": 1.216
       }
     ]
   },
