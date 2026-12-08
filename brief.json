@@ -1,80 +1,76 @@
 {
   "schema": 1,
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-08",
   "universe_size": 317,
-  "overview": "Screen favors momentum/quality names in software security, healthcare, and energy refiners. Several top quant scores are clouded by binary news: ZS guidance withdrawal amid M&A, MRNA insider selling plus downgrade, PANW facing a high-profile short call, and refiners (VLO, MPC) seeing analyst downgrades despite decent long-term scores. Best risk-adjusted setups are OKTA (clean earnings beat, no red flags) and MRNA/DD for long-term trend despite near-term noise. TGT and refiners show deteriorating analyst sentiment despite reasonable scores, warranting caution.",
+  "overview": "Breadth is mixed with pockets of strong momentum in security/tech (ZS, PANW, NET) and biotech/chemicals showing high long-term scores (MRNA, DD). Refiners (VLO, MPC) show decent long-term trend but weakening short-term momentum and analyst downgrades. News diligence flags insider selling in MRNA/BIIB and legal overhang in DD, tempering otherwise strong quant signals.",
   "short": [
     {
       "rank": 1,
-      "symbol": "OKTA",
+      "symbol": "PANW",
       "conviction": "high",
-      "thesis": "Strong short-term score with clean Q3 beat and guidance, no contradicting news, solid vol-adjusted momentum.",
-      "entry": "Consider entry on pullback toward 220-225 support; size normally given clean catalyst.",
-      "risks": "High RSI (63.8) and rich valuation could trigger profit-taking into next catalyst."
+      "thesis": "Strong short-term score with multiple price target raises and sharpe 1y 1.55 support continued momentum.",
+      "entry": "Consider entries on dips toward 440-445; size normally given high RSI near overbought.",
+      "risks": "RSI 70.3 is stretched, raising pullback risk if earnings/guidance disappoint."
     },
     {
       "rank": 2,
-      "symbol": "BIIB",
+      "symbol": "ZS",
       "conviction": "medium",
-      "thesis": "Positive price target raise and partnership news support momentum, though overbought RSI 77 flags near-term risk.",
-      "entry": "Wait for pullback below 300 given elevated RSI before adding full size.",
-      "risks": "Litifilimab phase 3 data could disappoint and reverse recent price target optimism."
+      "thesis": "Top short-term score driven by strong 6m momentum and bullish analyst price target increases.",
+      "entry": "Wait for pullback toward rising 50dma given extended mom_6m; keep position modest.",
+      "risks": "Negative mom_12_1 and rsi_band suggest momentum could be decelerating from a high base."
     },
     {
       "rank": 3,
       "symbol": "NET",
       "conviction": "low",
-      "thesis": "Decent short-term momentum and vol surge, with sector-wide post-quantum crypto migration narrative as tailwind.",
-      "entry": "Small starter position only; confirm follow-through above recent highs before adding.",
-      "risks": "Valuation is stretched and long-term score is weak, suggesting momentum could be short-lived."
+      "thesis": "Elevated short-term score with vol surge and 1m momentum suggesting active buying interest.",
+      "entry": "Small starter position only; watch for confirmation above recent highs.",
+      "risks": "Security vulnerability headline (SEO poisoning network) could pressure sentiment near-term."
     }
   ],
   "long": [
     {
       "rank": 1,
       "symbol": "DD",
-      "conviction": "high",
-      "thesis": "Strong long-term score with high consistency, sharpe, and 12-1 momentum, no contradicting news found.",
-      "entry": "Build position on any dip toward rising 200-day SMA support.",
-      "risks": "Lack of recent news coverage means limited visibility into near-term catalysts."
+      "conviction": "medium",
+      "thesis": "Highest long-term score with strong 6m/12m momentum, high consistency and sharpe 1.22.",
+      "entry": "Scale in gradually; add on pullbacks toward sma200 support given legal headline risk.",
+      "risks": "PFAS lawsuit from Prairie Island Indian Community could create episodic legal/financial overhang."
     },
     {
       "rank": 2,
       "symbol": "MRNA",
-      "conviction": "medium",
-      "thesis": "Exceptional 12-month momentum and sharpe support long-term quality trend despite near-term noise.",
-      "entry": "Scale in gradually; avoid chasing post-downgrade weakness, watch for stabilization.",
-      "risks": "Insider selling notice and sell-side downgrade could pressure shares near-term and should be monitored closely."
+      "conviction": "low",
+      "thesis": "Very high long-term score with exceptional mom_12_1 and sharpe, reflecting a strong uptrend.",
+      "entry": "Use small position size given conflicting signals; avoid chasing near highs.",
+      "risks": "Insider selling of $220M plus a Deutsche Bank downgrade to Sell directly contradict the quant signal."
     },
     {
       "rank": 3,
-      "symbol": "OKTA",
+      "symbol": "TGT",
       "conviction": "medium",
-      "thesis": "Long-term score supported by strong sharpe and momentum alongside confirmed earnings strength.",
-      "entry": "Treat as core holding addition on weakness; combine with short-term entry if pullback occurs.",
-      "risks": "Elevated vol_surge suggests crowded trade that could unwind quickly on broader tech selloff."
+      "thesis": "Solid long-term score with excellent consistency (0.77) and sharpe 2.16, indicating steady uptrend.",
+      "entry": "Attractive on any dip toward sma200 support; suitable for core long-term allocation.",
+      "risks": "Soft 1m/3m momentum suggests limited near-term catalyst to accelerate gains."
     }
   ],
   "avoid": [
     {
-      "symbol": "ZS",
-      "reason": "Withdrew financial guidance and canceled earnings call amid acquisition announcement, high uncertainty despite strong quant score."
-    },
-    {
-      "symbol": "PANW",
-      "reason": "High-profile short position announced by Michael Burry creates headline risk despite strong fundamentals."
+      "symbol": "BIIB",
+      "reason": "Insider selling and executive departure (NA lead exit) undercut an otherwise decent short-term score."
     },
     {
       "symbol": "VLO",
-      "reason": "Negative short-term momentum and mixed analyst sentiment despite reasonable long-term score."
+      "reason": "Negative short-term momentum, weak RSI band, and price target cut argue against entry despite long-term score."
     },
     {
       "symbol": "MPC",
-      "reason": "Downgraded to Neutral from Buy by Goldman Sachs with negative short-term momentum metrics."
+      "reason": "Goldman downgrade to Neutral and negative short-term momentum metrics contradict long-term quant appeal."
     },
     {
-      "symbol": "TGT",
-      "reason": "Downgraded to Sell by Roth Capital despite decent long-term score, sentiment conflict warrants caution."
+      "symbol": "DOCU",
+      "reason": "Weak long-term score and inconsistent momentum (mom_12_1 only 0.12) despite short-term vol surge."
     }
   ],
   "screen": {
@@ -82,124 +78,124 @@
       {
         "symbol": "ZS",
         "score": 1.88,
-        "r3m": 0.7001,
-        "rsi": 78
-      },
-      {
-        "symbol": "OKTA",
-        "score": 1.66,
-        "r3m": 0.3621,
-        "rsi": 64
+        "r3m": 0.6897,
+        "rsi": 63
       },
       {
         "symbol": "PANW",
-        "score": 1.66,
-        "r3m": 0.3917,
-        "rsi": 74
-      },
-      {
-        "symbol": "NET",
-        "score": 1.62,
-        "r3m": 0.313,
-        "rsi": 67
+        "score": 1.57,
+        "r3m": 0.3515,
+        "rsi": 70
       },
       {
         "symbol": "BIIB",
-        "score": 1.49,
-        "r3m": 0.3739,
-        "rsi": 77
+        "score": 1.53,
+        "r3m": 0.3887,
+        "rsi": 68
       },
       {
-        "symbol": "MRNA",
-        "score": 1.33,
-        "r3m": 0.6535,
-        "rsi": 58
-      },
-      {
-        "symbol": "DIS",
-        "score": 1.27,
-        "r3m": 0.2132,
-        "rsi": 71
-      },
-      {
-        "symbol": "RBLX",
-        "score": 1.23,
-        "r3m": 0.3775,
+        "symbol": "NET",
+        "score": 1.51,
+        "r3m": 0.2738,
         "rsi": 62
       },
       {
-        "symbol": "COST",
-        "score": 1.22,
-        "r3m": 0.1839,
-        "rsi": 61
+        "symbol": "DOCU",
+        "score": 1.41,
+        "r3m": 0.3509,
+        "rsi": 64
+      },
+      {
+        "symbol": "RBLX",
+        "score": 1.37,
+        "r3m": 0.4394,
+        "rsi": 72
+      },
+      {
+        "symbol": "MRNA",
+        "score": 1.36,
+        "r3m": 0.842,
+        "rsi": 62
       },
       {
         "symbol": "IDXX",
-        "score": 1.21,
-        "r3m": 0.3454,
-        "rsi": 63
+        "score": 1.26,
+        "r3m": 0.3806,
+        "rsi": 64
+      },
+      {
+        "symbol": "REGN",
+        "score": 1.22,
+        "r3m": 0.2779,
+        "rsi": 72
+      },
+      {
+        "symbol": "LNG",
+        "score": 1.2,
+        "r3m": 0.1615,
+        "rsi": 62
       }
     ],
     "long": [
       {
         "symbol": "MRNA",
         "score": 2.04,
-        "r3m": 0.6535,
-        "rsi": 58
+        "r3m": 0.842,
+        "rsi": 62
       },
       {
         "symbol": "DD",
         "score": 1.96,
-        "r3m": 0.2232,
-        "rsi": 67
-      },
-      {
-        "symbol": "OKTA",
-        "score": 1.37,
-        "r3m": 0.3621,
-        "rsi": 64
-      },
-      {
-        "symbol": "VLO",
-        "score": 1.28,
-        "r3m": -0.0372,
-        "rsi": 48
-      },
-      {
-        "symbol": "MPC",
-        "score": 1.27,
-        "r3m": -0.0303,
-        "rsi": 44
+        "r3m": 0.1981,
+        "rsi": 60
       },
       {
         "symbol": "TGT",
+        "score": 1.27,
+        "r3m": 0.098,
+        "rsi": 68
+      },
+      {
+        "symbol": "VLO",
         "score": 1.24,
-        "r3m": 0.0733,
-        "rsi": 66
+        "r3m": -0.0846,
+        "rsi": 46
+      },
+      {
+        "symbol": "MPC",
+        "score": 1.22,
+        "r3m": -0.0698,
+        "rsi": 42
+      },
+      {
+        "symbol": "OKTA",
+        "score": 1.13,
+        "r3m": 0.2457,
+        "rsi": 52
       },
       {
         "symbol": "PANW",
-        "score": 1.17,
-        "r3m": 0.3917,
-        "rsi": 74
+        "score": 1.11,
+        "r3m": 0.3515,
+        "rsi": 70
       },
       {
         "symbol": "PSX",
-        "score": 1.12,
-        "r3m": -0.0125,
+        "score": 1.09,
+        "r3m": -0.0347,
         "rsi": 47
       },
       {
         "symbol": "BIIB",
-        "score": 1.04,
-        "r3m": 0.3739,
-        "rsi": 77
+        "score": 0.98,
+        "r3m": 0.3887,
+        "rsi": 68
       },
       {
         "symbol": "ELF",
-        "score": 0.92,
-        "r3m": 0.1656,
-        "rsi": 66
+        "score": 0.84,
+        "r3m": 0.149,
+        "rsi": 57
       }
     ]
   },
