@@ -1,201 +1,201 @@
 {
   "schema": 1,
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "universe_size": 317,
-  "overview": "Screen favors cybersecurity and biotech momentum names alongside refiners and DD on long-term quality trends. Insider selling clusters (MRNA, RBLX, BIIB) warrant caution despite strong scores. Energy refiners show weak short-term momentum but solid long-term risk-adjusted returns. PANW's short-interest headline from a notable bear is a yellow flag despite price target raises.",
+  "overview": "Screen is dominated by healthcare/biotech and refiners showing strong long-term trend quality, while software/momentum names lead short-term. RBLX momentum is overheated with insider selling and a bearish price target, warranting caution. PANW has a notable high-profile short disclosed against it despite bullish price target revisions. Refiners (VLO, MPC, PSX) show solid long-term sharpe but negative near-term momentum and analyst target cuts, consistent with cyclical softness.",
   "short": [
     {
       "rank": 1,
-      "symbol": "ZS",
+      "symbol": "REGN",
       "conviction": "high",
-      "thesis": "Top short-term score with accelerating 6m momentum, analyst price target raise, and positive AI security product news.",
-      "entry": "Consider entries on pullback toward rising 200sma support; size normally given moderate RSI.",
-      "risks": "High valuation and crowded momentum trade could reverse sharply on any growth deceleration."
+      "thesis": "Strong vol-adjusted momentum and sharpe with price target raised to $1,100 on positive sentiment.",
+      "entry": "Consider entry on dips toward rising 50dma; size normally given moderate RSI of 67.",
+      "risks": "Pending patent litigation (PTAB) could create binary overhang."
     },
     {
       "rank": 2,
-      "symbol": "FTNT",
-      "conviction": "medium",
-      "thesis": "Strong volume surge and consistent uptrend supported by positive product/investor event news.",
-      "entry": "Enter in tranches; watch for follow-through above recent highs, invalidated below 1m moving average.",
-      "risks": "Lower 3m momentum vs peers suggests recent stalling that could precede a deeper pullback."
+      "symbol": "BIIB",
+      "conviction": "high",
+      "thesis": "Solid momentum and consistency backed by multiple analyst upgrades and positive LEQEMBI reimbursement news.",
+      "entry": "Enter on pullback to 20dma; invalidated if RSI breaks below 50 with volume.",
+      "risks": "Pharma regulatory/reimbursement decisions remain a wildcard."
     },
     {
       "rank": 3,
-      "symbol": "BIIB",
-      "conviction": "low",
-      "thesis": "Elevated vol surge and good sharpe but insider selling tempers conviction despite positive Leqembi reimbursement news.",
-      "entry": "Small starter position only; confirm momentum persists before adding.",
-      "risks": "Insider selling and binary pipeline readouts (Zorevunersen) could trigger volatility."
+      "symbol": "ZS",
+      "conviction": "medium",
+      "thesis": "High momentum score with AI security product launches supporting growth narrative.",
+      "entry": "Small position given competitive pressure headline; wait for consolidation above $250.",
+      "risks": "Cisco competitive encroachment in SASE market could cap upside."
     }
   ],
   "long": [
     {
       "rank": 1,
-      "symbol": "DD",
+      "symbol": "MRNA",
       "conviction": "high",
-      "thesis": "Best long-term score with strong 12m momentum, high consistency, and solid sharpe ratio despite PFAS litigation overhang.",
-      "entry": "Build position over time near 200sma support; litigation headlines are known risk already priced in.",
-      "risks": "PFAS lawsuit could expand into material liability affecting multi-year thesis."
+      "thesis": "Exceptional 6/12m momentum and sharpe with pipeline catalysts (Ebola vaccine trial) supporting re-rating.",
+      "entry": "Scale in on weakness toward 200dma; thesis invalidated by trial setbacks or guidance cuts.",
+      "risks": "Binary clinical trial and regulatory outcomes create volatility."
     },
     {
       "rank": 2,
-      "symbol": "MRNA",
+      "symbol": "DD",
       "conviction": "medium",
-      "thesis": "Exceptional long-term momentum and sharpe score with new pipeline catalyst (Ebola vaccine trial) despite notable insider sales.",
-      "entry": "Scale in gradually; reduce size given repeated insider selling signals near-term caution.",
-      "risks": "Large insider stock sales and historical volatility in vaccine-stock sentiment could cap upside."
+      "thesis": "Strong consistency and long-term trend with high sharpe, diversified industrial exposure.",
+      "entry": "Accumulate gradually; avoid chasing above $155 resistance.",
+      "risks": "PFAS litigation headline is a tail risk to monitor closely."
     },
     {
       "rank": 3,
       "symbol": "VLO",
       "conviction": "low",
-      "thesis": "Strong long-term sharpe and consistency in refining with accretive Houston refinery acquisition.",
-      "entry": "Wait for stabilization given negative short-term momentum before adding to long-term core position.",
-      "risks": "Venezuelan crude quality issue and weak near-term momentum suggest near-term headwinds."
+      "thesis": "High long-term sharpe and trend despite near-term softness, reflecting resilient refining margins.",
+      "entry": "Wait for RSI stabilization above 45 before adding; keep position small given negative short score.",
+      "risks": "Venezuelan crude quality issues and falling price targets signal near-term margin pressure."
     }
   ],
   "avoid": [
     {
-      "symbol": "RBLX",
-      "reason": "Negative long-term score, very high RSI (77) suggesting overbought, plus insider selling and bearish analyst price target."
+      "symbol": "PANW",
+      "reason": "High-profile disclosed short position (Michael Burry) conflicts with bullish quant/analyst signals."
     },
     {
-      "symbol": "PANW",
-      "reason": "Prominent short-seller disclosure (Michael Burry) contradicts otherwise strong quant momentum, elevated risk of volatility."
+      "symbol": "RBLX",
+      "reason": "Overheated RSI, insider selling, and a bearish $50 price target contradict strong short-term momentum score."
     },
     {
       "symbol": "MPC",
-      "reason": "Weak short-term momentum and declining analyst price targets offset otherwise decent long-term quality score."
+      "reason": "Negative short-term momentum and repeated price target cuts despite long-term trend strength."
     },
     {
-      "symbol": "TGT",
-      "reason": "Mild long-term score with no major catalyst; mostly routine retail partnership news, better opportunities elsewhere."
+      "symbol": "PSX",
+      "reason": "Weak near-term momentum and analyst target adjustments suggest limited near-term catalyst."
     }
   ],
   "screen": {
     "short": [
       {
-        "symbol": "ZS",
-        "score": 1.85,
-        "r3m": 0.6819,
-        "rsi": 61
+        "symbol": "RBLX",
+        "score": 1.8,
+        "r3m": 0.5314,
+        "rsi": 76
       },
       {
-        "symbol": "RBLX",
-        "score": 1.6,
-        "r3m": 0.5619,
-        "rsi": 77
+        "symbol": "ZS",
+        "score": 1.76,
+        "r3m": 0.5926,
+        "rsi": 56
       },
       {
         "symbol": "PANW",
-        "score": 1.57,
-        "r3m": 0.3468,
+        "score": 1.68,
+        "r3m": 0.3284,
+        "rsi": 62
+      },
+      {
+        "symbol": "REGN",
+        "score": 1.66,
+        "r3m": 0.3257,
         "rsi": 67
       },
       {
         "symbol": "BIIB",
-        "score": 1.53,
-        "r3m": 0.4018,
-        "rsi": 70
+        "score": 1.59,
+        "r3m": 0.3874,
+        "rsi": 69
       },
       {
         "symbol": "FTNT",
-        "score": 1.33,
-        "r3m": 0.1066,
-        "rsi": 64
-      },
-      {
-        "symbol": "REGN",
-        "score": 1.32,
-        "r3m": 0.3266,
-        "rsi": 73
+        "score": 1.48,
+        "r3m": 0.0978,
+        "rsi": 61
       },
       {
         "symbol": "IDXX",
-        "score": 1.31,
-        "r3m": 0.4216,
-        "rsi": 64
+        "score": 1.46,
+        "r3m": 0.4019,
+        "rsi": 58
       },
       {
         "symbol": "LNG",
-        "score": 1.24,
-        "r3m": 0.1626,
-        "rsi": 63
+        "score": 1.38,
+        "r3m": 0.1529,
+        "rsi": 60
       },
       {
-        "symbol": "MAR",
-        "score": 1.21,
-        "r3m": 0.2957,
+        "symbol": "DIS",
+        "score": 1.36,
+        "r3m": 0.2429,
+        "rsi": 72
+      },
+      {
+        "symbol": "PG",
+        "score": 1.27,
+        "r3m": 0.1958,
         "rsi": 59
-      },
-      {
-        "symbol": "DOCU",
-        "score": 1.19,
-        "r3m": 0.2807,
-        "rsi": 56
       }
     ],
     "long": [
       {
         "symbol": "MRNA",
         "score": 2.03,
-        "r3m": 0.8341,
-        "rsi": 58
+        "r3m": 0.6575,
+        "rsi": 52
       },
       {
         "symbol": "DD",
         "score": 1.97,
-        "r3m": 0.2511,
-        "rsi": 62
+        "r3m": 0.1977,
+        "rsi": 50
       },
       {
         "symbol": "VLO",
-        "score": 1.22,
-        "r3m": -0.0982,
-        "rsi": 44
+        "score": 1.27,
+        "r3m": -0.116,
+        "rsi": 43
       },
       {
         "symbol": "MPC",
-        "score": 1.21,
-        "r3m": -0.068,
-        "rsi": 41
-      },
-      {
-        "symbol": "TGT",
-        "score": 1.19,
-        "r3m": 0.1034,
-        "rsi": 56
-      },
-      {
-        "symbol": "PANW",
-        "score": 1.17,
-        "r3m": 0.3468,
-        "rsi": 67
-      },
-      {
-        "symbol": "OKTA",
-        "score": 1.16,
-        "r3m": 0.2191,
-        "rsi": 51
+        "score": 1.25,
+        "r3m": -0.0954,
+        "rsi": 38
       },
       {
         "symbol": "PSX",
-        "score": 1.1,
-        "r3m": -0.0338,
+        "score": 1.15,
+        "r3m": -0.0519,
+        "rsi": 43
+      },
+      {
+        "symbol": "TGT",
+        "score": 1.15,
+        "r3m": 0.0594,
+        "rsi": 46
+      },
+      {
+        "symbol": "PANW",
+        "score": 1.14,
+        "r3m": 0.3284,
+        "rsi": 62
+      },
+      {
+        "symbol": "OKTA",
+        "score": 1.12,
+        "r3m": 0.1784,
         "rsi": 47
       },
       {
         "symbol": "BIIB",
-        "score": 1.04,
-        "r3m": 0.4018,
-        "rsi": 70
+        "score": 1.11,
+        "r3m": 0.3874,
+        "rsi": 69
       },
       {
-        "symbol": "ELF",
-        "score": 0.89,
-        "r3m": 0.282,
-        "rsi": 60
+        "symbol": "TRGP",
+        "score": 0.87,
+        "r3m": 0.0592,
+        "rsi": 57
       }
     ]
   },
