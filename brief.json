@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "universe_size": 317,
-  "overview": "Screen favors momentum names in biotech, security software, and select cyclicals. RSI extremes on RBLX (75.6, overbought) warrant caution despite strong momentum. MRNA and BIIB show rare short+long alignment with supportive analyst actions, suggesting durable trends. Energy (VLO) and industrials (DD) offer long-term value with weaker near-term momentum. News flow is broadly clean, with no major red flags, though RBLX's extended RSI and SHOP's tax-service discontinuation merit watching.",
+  "overview": "Breadth favors quality momentum: cybersecurity (PANW, ZS, OKTA) and biotech (MRNA, BIIB, REGN) show strong trend/sharpe profiles with supportive analyst actions. SHOP and RBLX show short-term momentum with positive catalysts (AI checkout, ads). VLO and DD show long-term strength tied to cyclical/refining upgrades. No major contradicting news flags found; RBLX's overbought RSI and negative 12-1 momentum warrant caution sizing.",
   "short": [
     {
       "rank": 1,
-      "symbol": "BIIB",
+      "symbol": "PANW",
       "conviction": "high",
-      "thesis": "Strong short score with Wells Fargo upgrade to Buy and PT hike confirms momentum backed by fundamentals.",
-      "entry": "Enter near current levels or on dip toward dist_sma200 support; size normally given high consistency.",
-      "risks": "Biotech catalysts are binary and could reverse sentiment quickly."
+      "thesis": "Strong short/long scores, rising momentum, multiple price target raises and award recognition support continuation.",
+      "entry": "Consider entry on pullback toward $430-440 support; scale in given high RSI.",
+      "risks": "RSI near 64 leaves limited near-term upside before consolidation."
     },
     {
       "rank": 2,
-      "symbol": "PANW",
-      "conviction": "high",
-      "thesis": "Elevated short/long scores, strong sharpe, and accelerating AI-driven cyber demand narrative support continuation.",
-      "entry": "Buy on any pullback to the 50-day area; avoid chasing after large single-day gaps.",
-      "risks": "High valuation multiple makes stock sensitive to any guidance miss."
+      "symbol": "SHOP",
+      "conviction": "medium",
+      "thesis": "High short score with strong volume surge and AI-checkout partnership catalysts (OpenAI, Google) driving sentiment.",
+      "entry": "Enter on dips near $160 support; keep position smaller given weak 12-1 momentum.",
+      "risks": "Negative 12-1 momentum and elevated RSI suggest crowded trade risk."
     },
     {
       "rank": 3,
-      "symbol": "DIS",
+      "symbol": "ZS",
       "conviction": "medium",
-      "thesis": "Positive momentum with multiple price target raises and sports-rights bidding optionality.",
-      "entry": "Enter in tranches given moderate consistency score; watch mom_12_1 weakness.",
-      "risks": "Streaming competition and content cost inflation remain ongoing risks."
+      "thesis": "Solid short-term score with AI/cybersecurity partnership news (Google Gemini) supporting narrative momentum.",
+      "entry": "Buy on pullback to $250 area; watch for volume confirmation.",
+      "risks": "Negative vol_surge and weak sharpe indicate choppy recent price action."
     }
   ],
   "long": [
@@ -34,168 +34,164 @@
       "rank": 1,
       "symbol": "MRNA",
       "conviction": "high",
-      "thesis": "Top long score with strong 6/12m momentum, high sharpe, and positive pipeline data despite historical audit noise.",
-      "entry": "Accumulate on weakness toward dist_sma200 level; note RSI is neutral at 44 offering room to run.",
-      "risks": "Vaccine demand volatility and the safety-system audit headline could pressure sentiment."
+      "thesis": "Top long score with exceptional 6m/12-1 momentum and strong sharpe, reinforced by positive Phase 1/2 data.",
+      "entry": "Build position gradually; use $200 as risk-management level.",
+      "risks": "Audit report on safety systems could reignite regulatory scrutiny."
     },
     {
       "rank": 2,
       "symbol": "DD",
-      "conviction": "medium",
-      "thesis": "Strong long-term momentum and consistency with healthy sharpe ratio support a quality long-term trend.",
-      "entry": "Build position gradually; confirm trend continuation above sma200 slope turning more positive.",
-      "risks": "Industrial cyclicality and lack of recent news to confirm catalyst strength."
+      "conviction": "high",
+      "thesis": "Top-tier long score with excellent 6m/12-1 momentum and high consistency, reflecting durable industrial trend.",
+      "entry": "Accumulate on weakness toward $140; low short-term score suggests patience.",
+      "risks": "Flat 1m momentum suggests near-term stall before trend resumes."
     },
     {
       "rank": 3,
-      "symbol": "VLO",
-      "conviction": "low",
-      "thesis": "Analyst initiations and positive refining-sector positioning support long-term thesis despite weak short-term momentum.",
-      "entry": "Wait for RSI to stabilize above oversold territory (currently 35.1) before adding.",
-      "risks": "Negative 1m/3m momentum and refining margin volatility could extend downside near-term."
+      "symbol": "PANW",
+      "conviction": "high",
+      "thesis": "Elevated long score with strong sharpe and consistent uptrend, backed by bullish analyst targets.",
+      "entry": "Dollar-cost average on dips; align with existing short-term thesis for combined conviction.",
+      "risks": "High valuation leaves stock vulnerable to multiple compression on any growth miss."
     }
   ],
   "avoid": [
     {
       "symbol": "RBLX",
-      "reason": "RSI at 75.6 signals overbought conditions and negative 12-1 momentum despite strong recent run, risking a sharp pullback."
+      "reason": "Overbought RSI (69) with negative 12-1 momentum and negative sharpe suggest momentum may be exhausted despite recent news."
     },
     {
-      "symbol": "SHOP",
-      "reason": "Discontinuation of automated sales tax filing service could signal product execution issues despite bullish price momentum."
+      "symbol": "VLO",
+      "reason": "Negative short-term score and weak recent momentum despite bullish analyst upgrades; wait for confirmation before entry."
     },
     {
       "symbol": "OKTA",
-      "reason": "Weak vol_adj_mom and modest long score despite acquisition news suggest limited near-term catalyst strength."
-    },
-    {
-      "symbol": "TSN",
-      "reason": "Single upgrade headline with modest long score and flat 12-1 momentum lacks strong conviction for inclusion."
+      "reason": "Weaker vol-adjusted momentum and moderate conviction versus peers; monitor for stronger confirmation."
     }
   ],
   "screen": {
     "short": [
       {
         "symbol": "RBLX",
-        "score": 1.89,
-        "r3m": 0.5096,
-        "rsi": 76
+        "score": 1.97,
+        "r3m": 0.4621,
+        "rsi": 69
       },
       {
         "symbol": "SHOP",
-        "score": 1.71,
-        "r3m": 0.2973,
+        "score": 1.66,
+        "r3m": 0.3085,
         "rsi": 65
       },
       {
         "symbol": "BIIB",
-        "score": 1.61,
-        "r3m": 0.3628,
-        "rsi": 63
-      },
-      {
-        "symbol": "DIS",
-        "score": 1.61,
-        "r3m": 0.2123,
-        "rsi": 61
-      },
-      {
-        "symbol": "TSN",
-        "score": 1.52,
-        "r3m": 0.2168,
-        "rsi": 58
+        "score": 1.6,
+        "r3m": 0.3649,
+        "rsi": 65
       },
       {
         "symbol": "ZS",
-        "score": 1.51,
-        "r3m": 0.3488,
-        "rsi": 55
-      },
-      {
-        "symbol": "CSCO",
-        "score": 1.5,
-        "r3m": 0.0994,
-        "rsi": 66
-      },
-      {
-        "symbol": "YUM",
-        "score": 1.48,
-        "r3m": 0.2207,
-        "rsi": 61
-      },
-      {
-        "symbol": "REGN",
-        "score": 1.48,
-        "r3m": 0.3047,
-        "rsi": 58
+        "score": 1.49,
+        "r3m": 0.3292,
+        "rsi": 56
       },
       {
         "symbol": "PANW",
-        "score": 1.43,
-        "r3m": 0.1705,
+        "score": 1.48,
+        "r3m": 0.2138,
+        "rsi": 64
+      },
+      {
+        "symbol": "REGN",
+        "score": 1.45,
+        "r3m": 0.2963,
         "rsi": 61
+      },
+      {
+        "symbol": "CSCO",
+        "score": 1.4,
+        "r3m": 0.0902,
+        "rsi": 68
+      },
+      {
+        "symbol": "IDXX",
+        "score": 1.39,
+        "r3m": 0.3797,
+        "rsi": 54
+      },
+      {
+        "symbol": "DIS",
+        "score": 1.33,
+        "r3m": 0.1982,
+        "rsi": 51
+      },
+      {
+        "symbol": "PG",
+        "score": 1.32,
+        "r3m": 0.1709,
+        "rsi": 55
       }
     ],
     "long": [
       {
         "symbol": "MRNA",
-        "score": 2.04,
-        "r3m": 0.5015,
-        "rsi": 44
+        "score": 2.05,
+        "r3m": 0.3979,
+        "rsi": 45
       },
       {
         "symbol": "DD",
         "score": 1.99,
-        "r3m": 0.1655,
+        "r3m": 0.1593,
         "rsi": 46
       },
       {
         "symbol": "OKTA",
-        "score": 1.37,
-        "r3m": 0.0982,
-        "rsi": 51
-      },
-      {
-        "symbol": "VLO",
-        "score": 1.35,
-        "r3m": -0.1887,
-        "rsi": 35
+        "score": 1.45,
+        "r3m": 0.1021,
+        "rsi": 52
       },
       {
         "symbol": "PANW",
-        "score": 1.31,
-        "r3m": 0.1705,
-        "rsi": 61
+        "score": 1.4,
+        "r3m": 0.2138,
+        "rsi": 64
+      },
+      {
+        "symbol": "VLO",
+        "score": 1.38,
+        "r3m": -0.1913,
+        "rsi": 40
       },
       {
         "symbol": "MPC",
-        "score": 1.28,
-        "r3m": -0.1887,
-        "rsi": 30
+        "score": 1.3,
+        "r3m": -0.1939,
+        "rsi": 34
       },
       {
         "symbol": "BIIB",
         "score": 1.23,
-        "r3m": 0.3628,
-        "rsi": 63
+        "r3m": 0.3649,
+        "rsi": 65
       },
       {
         "symbol": "PSX",
-        "score": 1.15,
-        "r3m": -0.1311,
-        "rsi": 32
+        "score": 1.19,
+        "r3m": -0.1428,
+        "rsi": 38
       },
       {
         "symbol": "TGT",
-        "score": 1.13,
-        "r3m": 0.0261,
-        "rsi": 39
+        "score": 1.19,
+        "r3m": 0.0157,
+        "rsi": 44
       },
       {
-        "symbol": "LNG",
-        "score": 0.98,
-        "r3m": 0.1363,
-        "rsi": 46
+        "symbol": "NET",
+        "score": 1.01,
+        "r3m": 0.0432,
+        "rsi": 56
       }
     ]
   },
