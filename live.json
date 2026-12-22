@@ -1,173 +1,168 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-19T01:28:09+00:00",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-22T03:24:39+00:00",
+  "as_of": "2026-12-21",
   "market": "SPY",
   "regime": {
-    "label": "WEAK_BULL",
+    "label": "EUPHORIA",
     "probability": 1.0,
     "confirmed": true,
-    "days": 15,
+    "days": 5,
     "vol": "high",
     "stance": "HighVolDefensive",
     "uncertain": false,
-    "n_regimes": 6
+    "n_regimes": 5
   },
   "history": [
     {
-      "d": "2026-09-25",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
-    },
-    {
       "d": "2026-09-28",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-09-29",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-09-30",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-01",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-02",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-05",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-06",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-07",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-08",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-09",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-12",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-13",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-14",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-15",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-16",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-19",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-20",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-21",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-22",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-23",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-26",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-27",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-28",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-29",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-10-30",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-11-02",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-11-03",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-11-04",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-11-05",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-11-06",
-      "regime": "WEAK_BEAR",
-      "vol": "low"
+      "regime": "BEAR",
+      "vol": "mid"
     },
     {
       "d": "2026-11-09",
@@ -251,67 +246,72 @@
     },
     {
       "d": "2026-12-02",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-03",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-04",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-07",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-08",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-09",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-10",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-11",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-14",
-      "regime": "WEAK_BULL",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-12-15",
-      "regime": "WEAK_BULL",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-12-16",
-      "regime": "WEAK_BULL",
+      "regime": "CRASH",
       "vol": "high"
     },
     {
       "d": "2026-12-17",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-18",
-      "regime": "WEAK_BULL",
+      "regime": "EUPHORIA",
+      "vol": "high"
+    },
+    {
+      "d": "2026-12-21",
+      "regime": "EUPHORIA",
       "vol": "high"
     }
   ],
@@ -319,48 +319,48 @@
     "short": [
       {
         "symbol": "RBLX",
-        "score": 1.733
-      },
-      {
-        "symbol": "ZS",
-        "score": 1.472
-      },
-      {
-        "symbol": "PANW",
-        "score": 1.451
+        "score": 2.064
       },
       {
         "symbol": "CSCO",
-        "score": 1.443
+        "score": 1.531
       },
       {
-        "symbol": "MRNA",
-        "score": 1.415
+        "symbol": "CCL",
+        "score": 1.5
+      },
+      {
+        "symbol": "APP",
+        "score": 1.494
+      },
+      {
+        "symbol": "PANW",
+        "score": 1.464
       }
     ],
     "long": [
       {
         "symbol": "MRNA",
-        "score": 2.059
+        "score": 2.057
       },
       {
         "symbol": "DD",
-        "score": 1.984
-      },
-      {
-        "symbol": "OKTA",
-        "score": 1.501
+        "score": 1.974
       },
       {
         "symbol": "PANW",
-        "score": 1.487
+        "score": 1.526
+      },
+      {
+        "symbol": "OKTA",
+        "score": 1.498
       },
       {
         "symbol": "VLO",
-        "score": 1.413
+        "score": 1.441
       }
     ]
   },
-  "universe_size": 317,
+  "universe_size": 316,
   "disclaimer": "Automated research from a rules-based model. Informational only, not financial advice. No real money is traded from this output."
 }
