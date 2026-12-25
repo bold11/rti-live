@@ -1,24 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-24T02:50:31+00:00",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-25T02:41:02+00:00",
+  "as_of": "2026-12-24",
   "market": "SPY",
   "regime": {
     "label": "STRONG_BULL",
     "probability": 1.0,
     "confirmed": true,
-    "days": 3,
+    "days": 4,
     "vol": "mid",
     "stance": "MidVolCautious",
     "uncertain": false,
     "n_regimes": 6
   },
   "history": [
-    {
-      "d": "2026-09-30",
-      "regime": "STRONG_BEAR",
-      "vol": "mid"
-    },
     {
       "d": "2026-10-01",
       "regime": "STRONG_BEAR",
@@ -313,51 +308,56 @@
       "d": "2026-12-23",
       "regime": "STRONG_BULL",
       "vol": "mid"
+    },
+    {
+      "d": "2026-12-24",
+      "regime": "STRONG_BULL",
+      "vol": "mid"
     }
   ],
   "picks": {
     "short": [
       {
         "symbol": "RBLX",
-        "score": 1.987
+        "score": 2.036
       },
       {
         "symbol": "APP",
-        "score": 1.536
+        "score": 1.469
       },
       {
         "symbol": "SHOP",
-        "score": 1.515
+        "score": 1.435
       },
       {
-        "symbol": "CSCO",
-        "score": 1.443
+        "symbol": "ZS",
+        "score": 1.423
       },
       {
-        "symbol": "CCL",
-        "score": 1.353
+        "symbol": "PANW",
+        "score": 1.362
       }
     ],
     "long": [
       {
         "symbol": "MRNA",
-        "score": 2.048
+        "score": 2.053
       },
       {
         "symbol": "OKTA",
-        "score": 1.609
+        "score": 1.58
       },
       {
         "symbol": "PANW",
-        "score": 1.556
+        "score": 1.563
       },
       {
         "symbol": "MPC",
-        "score": 1.462
+        "score": 1.447
       },
       {
-        "symbol": "VLO",
-        "score": 1.454
+        "symbol": "DD",
+        "score": 1.414
       }
     ]
   },
