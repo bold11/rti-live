@@ -1,24 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-30T02:52:13+00:00",
-  "as_of": "2026-12-29",
+  "generated_at": "2026-12-31T02:52:19+00:00",
+  "as_of": "2026-12-30",
   "market": "SPY",
   "regime": {
-    "label": "NEUTRAL",
-    "probability": 0.0,
-    "confirmed": false,
-    "days": 4,
-    "vol": "low",
-    "stance": "LowVolBull",
-    "uncertain": true,
+    "label": "EUPHORIA",
+    "probability": 1.0,
+    "confirmed": true,
+    "days": 3,
+    "vol": "mid",
+    "stance": "MidVolCautious",
+    "uncertain": false,
     "n_regimes": 5
   },
   "history": [
-    {
-      "d": "2026-10-05",
-      "regime": "BEAR",
-      "vol": "high"
-    },
     {
       "d": "2026-10-06",
       "regime": "BEAR",
@@ -313,51 +308,56 @@
       "d": "2026-12-29",
       "regime": "NEUTRAL",
       "vol": "low"
+    },
+    {
+      "d": "2026-12-30",
+      "regime": "EUPHORIA",
+      "vol": "mid"
     }
   ],
   "picks": {
     "short": [
       {
         "symbol": "RBLX",
-        "score": 2.049
-      },
-      {
-        "symbol": "ZS",
-        "score": 1.519
-      },
-      {
-        "symbol": "APP",
-        "score": 1.47
+        "score": 2.026
       },
       {
         "symbol": "REGN",
-        "score": 1.453
+        "score": 1.583
       },
       {
-        "symbol": "CCI",
-        "score": 1.302
+        "symbol": "APP",
+        "score": 1.544
+      },
+      {
+        "symbol": "ZS",
+        "score": 1.514
+      },
+      {
+        "symbol": "CSCO",
+        "score": 1.35
       }
     ],
     "long": [
       {
         "symbol": "MRNA",
-        "score": 2.053
+        "score": 2.063
       },
       {
         "symbol": "OKTA",
-        "score": 1.589
-      },
-      {
-        "symbol": "MPC",
-        "score": 1.508
+        "score": 1.703
       },
       {
         "symbol": "PANW",
-        "score": 1.497
+        "score": 1.606
+      },
+      {
+        "symbol": "MPC",
+        "score": 1.491
       },
       {
         "symbol": "VLO",
-        "score": 1.466
+        "score": 1.426
       }
     ]
   },
