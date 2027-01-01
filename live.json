@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-31T02:52:19+00:00",
-  "as_of": "2026-12-30",
+  "generated_at": "2027-01-01T02:58:39+00:00",
+  "as_of": "2026-12-31",
   "market": "SPY",
   "regime": {
-    "label": "EUPHORIA",
+    "label": "BULL",
     "probability": 1.0,
     "confirmed": true,
-    "days": 3,
+    "days": 8,
     "vol": "mid",
     "stance": "MidVolCautious",
     "uncertain": false,
@@ -15,158 +15,153 @@
   },
   "history": [
     {
-      "d": "2026-10-06",
-      "regime": "BEAR",
-      "vol": "high"
-    },
-    {
       "d": "2026-10-07",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-08",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-09",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-12",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-13",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-14",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-15",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-16",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-19",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-20",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-21",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-22",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-23",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-26",
-      "regime": "NEUTRAL",
+      "regime": "BEAR",
       "vol": "low"
     },
     {
       "d": "2026-10-27",
       "regime": "BEAR",
-      "vol": "high"
+      "vol": "low"
     },
     {
       "d": "2026-10-28",
       "regime": "BEAR",
-      "vol": "high"
+      "vol": "low"
     },
     {
       "d": "2026-10-29",
       "regime": "BEAR",
-      "vol": "high"
+      "vol": "low"
     },
     {
       "d": "2026-10-30",
       "regime": "BEAR",
-      "vol": "high"
+      "vol": "low"
     },
     {
       "d": "2026-11-02",
       "regime": "BEAR",
-      "vol": "high"
+      "vol": "low"
     },
     {
       "d": "2026-11-03",
       "regime": "BEAR",
-      "vol": "high"
+      "vol": "low"
     },
     {
       "d": "2026-11-04",
       "regime": "BEAR",
-      "vol": "high"
+      "vol": "low"
     },
     {
       "d": "2026-11-05",
       "regime": "BEAR",
-      "vol": "high"
+      "vol": "low"
     },
     {
       "d": "2026-11-06",
       "regime": "BEAR",
-      "vol": "high"
+      "vol": "low"
     },
     {
       "d": "2026-11-09",
-      "regime": "CRASH",
-      "vol": "high"
+      "regime": "BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-11-10",
-      "regime": "CRASH",
-      "vol": "high"
+      "regime": "BEAR",
+      "vol": "low"
     },
     {
       "d": "2026-11-11",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-11-12",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-11-13",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-11-16",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-11-17",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
@@ -196,122 +191,127 @@
     },
     {
       "d": "2026-11-25",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-11-27",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-11-30",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-01",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-02",
-      "regime": "BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-03",
-      "regime": "BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-04",
-      "regime": "BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-07",
-      "regime": "BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-08",
-      "regime": "BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-09",
-      "regime": "BEAR",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-10",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-11",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-14",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-15",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-16",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-17",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-18",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-21",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-22",
-      "regime": "CRASH",
+      "regime": "EUPHORIA",
       "vol": "high"
     },
     {
       "d": "2026-12-23",
-      "regime": "NEUTRAL",
-      "vol": "low"
+      "regime": "BULL",
+      "vol": "mid"
     },
     {
       "d": "2026-12-24",
-      "regime": "NEUTRAL",
-      "vol": "low"
+      "regime": "BULL",
+      "vol": "mid"
     },
     {
       "d": "2026-12-28",
-      "regime": "NEUTRAL",
-      "vol": "low"
+      "regime": "BULL",
+      "vol": "mid"
     },
     {
       "d": "2026-12-29",
-      "regime": "NEUTRAL",
-      "vol": "low"
+      "regime": "BULL",
+      "vol": "mid"
     },
     {
       "d": "2026-12-30",
-      "regime": "EUPHORIA",
+      "regime": "BULL",
+      "vol": "mid"
+    },
+    {
+      "d": "2026-12-31",
+      "regime": "BULL",
       "vol": "mid"
     }
   ],
@@ -319,45 +319,45 @@
     "short": [
       {
         "symbol": "RBLX",
-        "score": 2.026
-      },
-      {
-        "symbol": "REGN",
-        "score": 1.583
-      },
-      {
-        "symbol": "APP",
-        "score": 1.544
+        "score": 2.05
       },
       {
         "symbol": "ZS",
-        "score": 1.514
+        "score": 1.65
       },
       {
-        "symbol": "CSCO",
-        "score": 1.35
+        "symbol": "REGN",
+        "score": 1.589
+      },
+      {
+        "symbol": "APP",
+        "score": 1.543
+      },
+      {
+        "symbol": "BIIB",
+        "score": 1.461
       }
     ],
     "long": [
       {
         "symbol": "MRNA",
-        "score": 2.063
+        "score": 2.069
       },
       {
         "symbol": "OKTA",
-        "score": 1.703
+        "score": 1.688
       },
       {
         "symbol": "PANW",
-        "score": 1.606
+        "score": 1.616
       },
       {
         "symbol": "MPC",
-        "score": 1.491
+        "score": 1.54
       },
       {
         "symbol": "VLO",
-        "score": 1.426
+        "score": 1.509
       }
     ]
   },
